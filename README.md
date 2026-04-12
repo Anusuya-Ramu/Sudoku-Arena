@@ -1,6 +1,6 @@
 # Sudoku-Arena
 🧩 Sudoku Arena  Sudoku Arena is a modern, interactive web-based Sudoku game that allows users to play, compete, and track their performance in real time. Built with a clean UI and smooth user experience, it supports multiple difficulty levels, authentication, and leaderboard ranking.
-🚀 🧩 Sudoku Arena
+
 <p align="center"> <img src="https://img.shields.io/badge/Project-Sudoku_Arena-purple?style=for-the-badge"/> <img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge"/> <img src="https://img.shields.io/badge/Made%20With-JavaScript-yellow?style=for-the-badge"/> <img src="https://img.shields.io/badge/Backend-Firebase-orange?style=for-the-badge"/> </p>
 <p align="center"> <b>🎮 Play • 🏆 Compete • 📊 Rank</b><br> A modern Sudoku web app with authentication, leaderboard, and interactive gameplay. </p>
 🌐 Live Preview (Add your link here)
@@ -8,7 +8,7 @@
 🔗 https://your-live-link.com
 
 🎥 Demo
-<p align="center"> <img src="https://media.giphy.com/media/l0HlBO7eyXzSZkJri/giphy.gif" width="600"/> </p>
+<p align="center"> <img src=""C:\Users\pavit\Videos\Screen Recordings\Screen Recording 2026-04-12 151141.mp4"" width="600"/> </p>
 ✨ Features
 🔐 Authentication
 Login & Signup system
