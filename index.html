@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sudoku Arena</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="orb" style="width:200px;height:200px;top:5%;left:2%"></div>
+  <div class="orb" style="width:100px;height:100px;top:40%;right:5%"></div>
+  <div class="orb" style="width:140px;height:140px;bottom:10%;left:55%"></div>
+
+  <nav>
+    <a href="index.html" class="nav-logo">
+      <span class="logo-badge">
+        <span class="logo-dot r"></span>
+        <span class="logo-dot y"></span>
+        <span class="logo-dot g"></span>
+      </span>
+      <span>MORE<br><span class="logo-text">digital hosting</span></span>
+    </a>
+    <div class="nav-links"><button class="theme-toggle" id="theme-btn" onclick="toggleTheme()">☀️ Light</button>
+      <a href="index.html" class="active">Home</a>
+      <span id="player-name" style="color:var(--accent);font-size:13px;font-weight:600;padding:5px 10px"></span>
+      <a href="about.html">How It Works</a>
+      <a href="login.html">Login</a>
+      <a href="signup.html">Sign Up</a>
+    </div>
+  </nav>
+
+  <div class="game-page">
+    <h1>⬡ SUDOKU ARENA</h1>
+
+    <div class="game-info">
+      <div>Difficulty: <span id="diff-label">Medium</span></div>
+      <div>Mistakes: <span id="mistakes">0</span>/3</div>
+    </div>
+
+    <div class="timer" id="timer">00:00</div>
+
+    <div class="difficulty">
+      <button class="diff-btn" onclick="setDifficulty('easy',this)">Easy</button>
+      <button class="diff-btn active" onclick="setDifficulty('medium',this)">Medium</button>
+      <button class="diff-btn" onclick="setDifficulty('hard',this)">Hard</button>
+    </div>
+
+    <div id="grid"></div>
+
+    <div class="btn-row">
+      <button class="btn accent" onclick="startGame()">▶ New Game</button>
+      <button class="btn" onclick="solveSudoku()">⚡ Solve</button>
+      <button class="btn" onclick="saveScore()">🏅 Submit Score</button>
+      <a href="leaderboard.html" class="btn">🏆 Leaderboard</a>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <div class="modal-overlay" id="win-modal">
+    <div class="modal">
+      <h3>🎉 Puzzle Solved!</h3>
+      <p id="win-msg">You completed it in 00:00</p>
+      <button class="primary-btn" onclick="startGame(); closeModal()">Play Again</button>
+    </div>
+  </div>
+
+  <script src="sudoku.js"></script>
+  <script src="app.js"></script>
+<script src="theme.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+  <script src="firebase-config.js"></script>
+</body>
+</html>

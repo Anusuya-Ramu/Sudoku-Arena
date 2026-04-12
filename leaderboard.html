@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leaderboard – Sudoku Arena</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="orb" style="width:180px;height:180px;top:10%;right:5%"></div>
+  <div class="orb" style="width:100px;height:100px;bottom:20%;left:8%"></div>
+
+  <nav>
+    <a href="index.html" class="nav-logo">
+      <span class="logo-badge">
+        <span class="logo-dot r"></span>
+        <span class="logo-dot y"></span>
+        <span class="logo-dot g"></span>
+      </span>
+      <span>MORE<br><span class="logo-text">digital hosting</span></span>
+    </a>
+    <div class="nav-links">
+      <button class="theme-toggle" id="theme-btn" onclick="toggleTheme()">☀️ Light</button>
+      <a href="index.html">Home</a>
+      <a href="about.html">How It Works</a>
+      <a href="login.html">Login</a>
+      <a href="signup.html">Sign Up</a>
+    </div>
+  </nav>
+
+  <div class="leaderboard-page">
+    <h2>🏆 Leaderboard</h2>
+    <div class="card">
+      <table class="score-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Player</th>
+            <th>Difficulty</th>
+            <th>Time</th>
+            <th>Score</th>
+          </tr>
+        </thead>
+        <tbody id="scores"></tbody>
+      </table>
+    </div>
+    <div style="text-align:center;margin-top:1rem">
+      <a href="index.html" class="btn" style="display:inline-block;padding:10px 24px;border-radius:8px;font-size:14px;font-weight:600;cursor:pointer;border:1px solid var(--border);background:var(--bg-card);color:var(--text-primary);text-decoration:none">← Play Now</a>
+    </div>
+  </div>
+
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+  <script src="firebase-config.js"></script>
+  <script src="leaderboard.js"></script>
+  <script src="theme.js"></script>
+</body>
+</html>
